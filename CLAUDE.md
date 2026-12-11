@@ -64,23 +64,24 @@ The repo is my home base. Structure:
 
 | Folder       | Purpose                                                        |
 |--------------|----------------------------------------------------------------|
-| `clients/`   | Anonymised per-client notes (by client code only).             |
+| `clients/`   | One folder per client: environment notes, contacts, history.   |
 | `templates/` | Reusable proposals, quotes, emails, reports.                   |
 | `scripts/`   | PowerShell and other scripts, tested and commented.            |
 | `sops/`      | Standard operating procedures and runbooks.                    |
 | `notes/`     | Meeting notes, ideas, working notes.                           |
 
-- **Public repo:** `ht-it-solutions/workspace` is deliberately **public**. Anything
-  committed here can be read by anyone, so it must be safe to publish:
-  - **No client names, contacts, addresses, tenant IDs, domains, IP ranges,
-    network diagrams or environment details.** Use client codes (e.g. `CLIENT-01`)
-    and keep the mapping from codes to real clients outside this repo.
-  - No personal data (GDPR), no secrets, no internal pricing unless the user
-    says it may be public.
-  - Before every commit, check the changes for anything identifying; if in doubt,
-    leave it out and ask.
-  - Client-specific notes that need real details belong in a private location
-    (e.g. SharePoint/OneDrive); ask the user where.
+- **Repo visibility: must be PRIVATE.** The user wants `ht-it-solutions/workspace`
+  private. As of 11.12.2026 it is still public on GitHub (Claude cannot change
+  repository settings; the user does this in GitHub).
+  - **Before adding any client data, check visibility**
+    (`gh api repos/ht-it-solutions/workspace --jq .private` must be `true`).
+  - **Once private:** client names, contacts and environment notes may be stored
+    in `clients/<client-name>/`.
+  - **While public:** use client codes only (e.g. `CLIENT-01`) and nothing
+    identifying: no names, contacts, tenant IDs, domains, IP ranges or
+    environment details.
+  - Always, private or not: no secrets (passwords, keys, recovery codes) and
+    personal data only where needed for the work (GDPR).
 - Scripts: include a header (purpose, requirements, parameters, read-only or
   change-making), use `-WhatIf` support where sensible, never hard-code credentials.
 - Commit with clear messages; work on the branch the session specifies.
@@ -98,7 +99,6 @@ The repo is my home base. Structure:
 - Preferred document formats (Word/PDF/Google) and any company branding/templates?
 - Ticketing / PSA / RMM / documentation tools in use (e.g. Autotask, NinjaOne, IT Glue)?
 - Standard pricing, hourly rates and contract types for quotes?
-- Where should real client details live (SharePoint/OneDrive folder, PSA, other)?
 - Other German regulations to track (e.g. NIS2, GoBD, § 203 StGB for professional secrecy)?
 
 ## 9. How this file evolves
@@ -115,3 +115,5 @@ The repo is my home base. Structure:
   style, locale, sectors, GDPR, repo structure). Flagged that the repo is public.
 - **11.12.2026:** User wants the repo to stay public. Replaced the client-data rule:
   only anonymised, publishable content here; real client details live elsewhere.
+- **11.12.2026:** User decided the repo should NOT be public. Visibility target is
+  private; client data allowed only once GitHub shows the repo as private.
