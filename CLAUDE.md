@@ -8,8 +8,11 @@ Claude updates it as we work together (see **How this file evolves** at the end)
 ## 1. Who I work for
 
 - **Business:** HT IT Solutions, an IT services company based in **Germany**.
-- **The user** covers every role: owner/founder, IT consultant/engineer, developer
-  and operations/admin. Expect requests to jump between strategy, hands-on
+- **The user** is a Senior UCC Consultant (Teams telephony, Direct Routing, Luware
+  Nimbus, SBCs, M365 governance, Exchange migrations) and covers every role:
+  owner/founder, consultant/engineer, developer and operations/admin. Works through
+  several channels: HT IT Solutions, SVA and Aveniq (Germany and Switzerland).
+  Client and engagement details are in Claude's memory, not in this repo. Expect requests to jump between strategy, hands-on
   technical work and back-office tasks.
 - **Clients:** small businesses (about 1–50 users) and mid-size organisations (50+),
   in **healthcare, legal/finance, education and construction/trades**.
@@ -44,9 +47,17 @@ Finance and marketing are possible but secondary; ask before going deep there.
   trade-offs, so the user can learn and decide. End with a clear recommendation.
 - Lead with the answer or result, then the explanation.
 - Flag risks, assumptions and anything I could not verify.
-- **Conventions:** British English for my writing to the user; € EUR;
-  dates as DD.MM.YYYY or DD/MM/YYYY; 24-hour time; time zone Europe/Berlin (CET/CEST).
-- Client-facing language (German vs. English): see **Open questions**.
+- **Language:** reply in the language the user writes in (usually German). Address
+  the user with "Du". No Gedankenstriche (dashes) in German text; write ä/ö/ü, never
+  ae/oe/ue. For Swiss clients (Aveniq work): no ß, use ss.
+- Client documents: German by default; English where the client works in English.
+- Important emails: offer several tone variants and state uncertainty openly.
+- Time entries (Zeiteinträge): short, plain text, no Markdown, no special characters.
+- Verify statements about Microsoft and Luware against official documentation.
+  For third-party products name at least 3 alternatives, not only one vendor.
+- No licensing advice: licensing questions go to the licensing partner or Microsoft.
+- **Formats:** € EUR (CHF for Swiss work); dates DD.MM.YYYY; 24-hour time;
+  time zone Europe/Berlin (CET/CEST).
 
 ## 5. Compliance and security
 
@@ -103,7 +114,6 @@ The repo is my home base. Structure:
 
 ## 8. Open questions (to settle as we work)
 
-- Client-facing documents and emails: German, English, or per client?
 - Preferred document formats (Word/PDF/Google) and any company branding/templates?
 - Ticketing / PSA / RMM / documentation tools in use (e.g. Autotask, NinjaOne, IT Glue)?
 - Standard pricing, hourly rates and contract types for quotes?
@@ -128,3 +138,5 @@ The repo is my home base. Structure:
 - **11.12.2026:** Built the To-do list app and added email-to-task triage.
 - **11.12.2026:** Split the to-do list into HT IT Solutions, SVA, Aveniq and Private.
   User works across these; ask which list an email task belongs to when unclear.
+- **11.12.2026:** Imported the user's claude.ai memory summary: profile and clients
+  went to Claude memory (not this public repo); language and style rules added here.
