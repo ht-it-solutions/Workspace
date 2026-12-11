@@ -64,17 +64,23 @@ The repo is my home base. Structure:
 
 | Folder       | Purpose                                                        |
 |--------------|----------------------------------------------------------------|
-| `clients/`   | One folder per client: environment notes, contacts, history.   |
+| `clients/`   | Anonymised per-client notes (by client code only).             |
 | `templates/` | Reusable proposals, quotes, emails, reports.                   |
 | `scripts/`   | PowerShell and other scripts, tested and commented.            |
 | `sops/`      | Standard operating procedures and runbooks.                    |
 | `notes/`     | Meeting notes, ideas, working notes.                           |
 
-- **Client data rule:** the user wants client names and details kept here, in a
-  private repo. **As of 11.12.2026 the GitHub repo `ht-it-solutions/workspace` is
-  PUBLIC.** Until it is made private, store no client names, contacts or
-  environment details here; use client codes (e.g. `CLIENT-01`) and keep only
-  generic material. Re-check visibility before adding client data.
+- **Public repo:** `ht-it-solutions/workspace` is deliberately **public**. Anything
+  committed here can be read by anyone, so it must be safe to publish:
+  - **No client names, contacts, addresses, tenant IDs, domains, IP ranges,
+    network diagrams or environment details.** Use client codes (e.g. `CLIENT-01`)
+    and keep the mapping from codes to real clients outside this repo.
+  - No personal data (GDPR), no secrets, no internal pricing unless the user
+    says it may be public.
+  - Before every commit, check the changes for anything identifying; if in doubt,
+    leave it out and ask.
+  - Client-specific notes that need real details belong in a private location
+    (e.g. SharePoint/OneDrive); ask the user where.
 - Scripts: include a header (purpose, requirements, parameters, read-only or
   change-making), use `-WhatIf` support where sensible, never hard-code credentials.
 - Commit with clear messages; work on the branch the session specifies.
@@ -92,6 +98,7 @@ The repo is my home base. Structure:
 - Preferred document formats (Word/PDF/Google) and any company branding/templates?
 - Ticketing / PSA / RMM / documentation tools in use (e.g. Autotask, NinjaOne, IT Glue)?
 - Standard pricing, hourly rates and contract types for quotes?
+- Where should real client details live (SharePoint/OneDrive folder, PSA, other)?
 - Other German regulations to track (e.g. NIS2, GoBD, § 203 StGB for professional secrecy)?
 
 ## 9. How this file evolves
@@ -106,3 +113,5 @@ The repo is my home base. Structure:
 
 - **11.12.2026:** Created from the first interview (role, focus areas, autonomy,
   style, locale, sectors, GDPR, repo structure). Flagged that the repo is public.
+- **11.12.2026:** User wants the repo to stay public. Replaced the client-data rule:
+  only anonymised, publishable content here; real client details live elsewhere.
