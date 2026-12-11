@@ -91,7 +91,8 @@ The repo is my home base. Structure:
 - **Microsoft 365:** Outlook mail and calendar, Teams, SharePoint/OneDrive.
 - **Plaud:** meeting recordings, transcripts and notes.
 - **To-do list app** (artifact "To-do list", slug `730c86f0-8a4c-4a6f-8d96-726136b8d0d0`):
-  tasks live in its database, collection `tasks` (fields: title, priority 1=High
+  tasks live in its database, collection `tasks` (fields: title, biz ht/sva/aveniq/private
+  (separate lists: HT IT Solutions, SVA, Aveniq, Private; missing = ht), priority 1=High
   2=Medium 3=Low, due YYYY-MM-DD, done, source manual/email, note, created).
   Read it with db_query when the user asks for their list. Source in `apps/todo/`.
 - **Daily email triage:** read new Outlook mail, skip newsletters/marketing, and add
@@ -125,3 +126,5 @@ The repo is my home base. Structure:
 - **11.12.2026:** User decided the repo should NOT be public. Visibility target is
   private; client data allowed only once GitHub shows the repo as private.
 - **11.12.2026:** Built the To-do list app and added email-to-task triage.
+- **11.12.2026:** Split the to-do list into HT IT Solutions, SVA, Aveniq and Private.
+  User works across these; ask which list an email task belongs to when unclear.
